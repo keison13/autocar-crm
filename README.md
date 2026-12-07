@@ -9,8 +9,6 @@
 ![pgvector](https://img.shields.io/badge/pgvector-vetores-4B7BEC)
 ![Groq](https://img.shields.io/badge/Groq-LLM%20%26%20Whisper-F55036)
 
-> 🎥 **[Inserir aqui o link do vídeo de demonstração ou GIF do sistema em funcionamento]**
-
 ## Visão geral e problema resolvido
 
 A AutoCar Motors reúne em uma única aplicação a vitrine de veículos seminovos, um consultor virtual multimodal e um painel administrativo orientado a dados. Clientes podem buscar veículos por texto ou voz, receber recomendações contextualizadas e demonstrar interesse durante a conversa. A equipe da loja gerencia o estoque e os leads em uma área administrativa protegida.

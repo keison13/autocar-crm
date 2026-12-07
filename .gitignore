@@ -1,0 +1,26 @@
+# Environment files and local notes
+.env
+.env.*
+!.env.example
+Prompts.md
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Next.js frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Locally uploaded vehicle photos
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Operating system and editor
+.DS_Store
+Thumbs.db
+.vscode/
